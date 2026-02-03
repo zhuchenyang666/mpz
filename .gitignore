@@ -1,0 +1,19 @@
+# Visual Studio 缓存目录
+.vs/
+# 编译输出目录
+x64/
+x86/
+Debug/
+Release/
+# 项目编译中间文件
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+# 系统临时文件
+Thumbs.db
+.DS_Store
+# 用户配置文件
+*.vcxproj.user
